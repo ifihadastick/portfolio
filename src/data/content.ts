@@ -12,7 +12,8 @@ export const profile = {
 };
 
 export const certifications = [
-  { name: 'NVIDIA-Certified Professional: Accelerated Data Science', org: 'NVIDIA', date: '2025' },
+  { name: 'KCNA: Kubernetes and Cloud Native Associate', org: 'The Linux Foundation / CNCF', date: 'Sep 2026' },
+  { name: 'NVIDIA-Certified Professional: Accelerated Data Science', org: 'NVIDIA', date: 'Jan 2026' },
   { name: 'NVIDIA-Certified Associate: AI Infrastructure & Operations', org: 'NVIDIA', date: '2025' },
   { name: 'Nutanix Certified Professional – Artificial Intelligence', org: 'Nutanix', date: '2024' },
   { name: 'Nutanix Certified Professional – Multicloud Infrastructure 6', org: 'Nutanix', date: 'Oct 2023' },
@@ -213,10 +214,10 @@ export const experience = [
 export const education = [
   {
     school: 'Georgia Institute of Technology',
-    degree: 'Master of Science, Analytics (in progress)',
-    dates: 'August 2022 – 2026',
+    degree: 'Master of Science, Analytics',
+    dates: 'August 2022 – December 2026',
     description:
-      'Completing a rigorous, top-ranked interdisciplinary curriculum with a focus on machine learning, natural language processing, and statistical modeling. Gained hands-on expertise across the data lifecycle, using Python, R, and advanced simulation techniques to build scalable data pipelines and extract features from high-dimensional datasets. Applied theoretical frameworks to real-world enterprise challenges through a culminating practicum, developing a competitive install heat map and an interactive data platform to drive data-informed business decisions.',
+      'Completed a rigorous, top-ranked interdisciplinary curriculum with a focus on machine learning, natural language processing, and statistical modeling. Gained hands-on expertise across the data lifecycle, using Python, R, and advanced simulation techniques to build scalable data pipelines and extract features from high-dimensional datasets. Applied theoretical frameworks to real-world enterprise challenges through a culminating practicum, developing a competitive install heat map and an interactive data platform to drive data-informed business decisions.',
   },
   {
     school: 'Middle Tennessee State University',
